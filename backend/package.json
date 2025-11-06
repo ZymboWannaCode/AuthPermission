@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "any",
+  "main": "index.js",
+  "scripts": {
+    "test": "node run"
+  },
+  "keywords": [
+    "backend"
+  ],
+  "author": "budi",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
